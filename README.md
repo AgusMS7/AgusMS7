@@ -6,10 +6,8 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg">
-  <img src="assets/typing-light.svg" width="720" style="max-width: 100%; height: auto;" alt="Building Groasis: booking for beauty businesses. TypeScript, React, Next.js and PostgreSQL. REST APIs, Docker, CI and live demos.">
+  <img src="assets/typing-light.svg" width="720" style="max-width: 100%; height: auto;" alt="Make it look simple. Make it actually work.">
 </picture>
-
-*Make it look simple. Make it actually work.*
 
 `2 live demos · 1 real-client product · 1 system in production`
 
@@ -37,8 +35,10 @@ interface, API, database and deployment.
   system](https://hospital-militar.fullsalud.com.ar/) runs in production.
 - **Degree in Programming**, UTN Mendoza (2025). First year of Systems
   Engineering completed in 2021; paused, with plans to resume.
-- Repair technician since age 13; networks and user support built the
-  systems mindset I work with today.
+- Independent tech support since 2015 (age 13): diagnostics, repairs and
+  after-sales. Network installation and user support at a WiFi ISP in 2019.
+- Excel/VBA automation for administrative systems; I built and still
+  maintain one for a nonprofit organization.
 - Spanish native · English B2 · GMT-3.
 
 </td>
@@ -51,32 +51,47 @@ interface, API, database and deployment.
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 **Frontend**
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![RTK Query](https://img.shields.io/badge/RTK_Query-764ABC?style=for-the-badge&logo=redux&logoColor=white)
 
-**Backend and data**
+**Backend**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-111318?style=for-the-badge)
+
+**Databases and ORM**
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![TypeORM](https://img.shields.io/badge/TypeORM-E0234E?style=for-the-badge&logo=typeorm&logoColor=white)
+![JPA](https://img.shields.io/badge/JPA-59606A?style=for-the-badge)
 
-**Tools and infrastructure**
+**Testing**
 
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
+
+**Infrastructure**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-`SQL · TypeORM · JPA · REST APIs`
-
-Also: C/C++ (training and robotics) · MySQL · MongoDB (academic background).
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![Neon](https://img.shields.io/badge/Neon-00E5FF?style=for-the-badge&logo=neon&logoColor=black)
 
 </td>
 </tr>
@@ -107,9 +122,13 @@ limits and evidence — live in my [portfolio](https://agustinsandoval.is-a.dev/
 
 ## Contact
 
-<a href="https://agustinsandoval.is-a.dev/en"><img src="https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" style="vertical-align: middle;"></a>
-<a href="https://www.linkedin.com/in/agustin-sandoval7/"><img src="assets/contact/linkedin.svg" height="28" alt="LinkedIn logo" style="vertical-align: middle;"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" style="vertical-align: middle;"></a>
-<a href="mailto:agustin.matias.sandoval@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" style="vertical-align: middle;"></a>
+<a href="https://agustinsandoval.is-a.dev/en"><img src="assets/contact/portfolio.png" height="26" alt="Agustín Sandoval portfolio logo" style="vertical-align: middle;"> <strong>Portfolio</strong></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/agustin-sandoval7/"><img src="assets/contact/linkedin.svg" height="26" alt="LinkedIn logo" style="vertical-align: middle;"> <strong>LinkedIn</strong></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="mailto:agustin.matias.sandoval@gmail.com"><img src="assets/contact/gmail.svg" height="26" alt="Gmail logo" style="vertical-align: middle;"> <strong>Email</strong></a>
+
+[agustin.matias.sandoval@gmail.com](mailto:agustin.matias.sandoval@gmail.com)
 
 Mendoza, Argentina (GMT-3) · Open to full-time roles, remote, hybrid or on-site ·
 Résumé in English and Spanish on the portfolio.
