@@ -132,15 +132,13 @@ limits and evidence — live in my [portfolio](https://agustinsandoval.is-a.dev/
 
 ## Contact
 
-<a href="https://agustinsandoval.is-a.dev/en"><img src="assets/contact/portfolio.png" height="26" alt="Agustín Sandoval portfolio logo" style="vertical-align: middle;"> <strong>Portfolio</strong></a>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/agustin-sandoval7/"><img src="assets/contact/linkedin.svg" height="26" alt="LinkedIn logo" style="vertical-align: middle;"> <strong>LinkedIn</strong></a>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="mailto:agustin.matias.sandoval@gmail.com"><img src="assets/contact/gmail.svg" height="26" alt="Gmail logo" style="vertical-align: middle;"> <strong>Email</strong></a>
+<a href="https://agustinsandoval.is-a.dev/en"><img src="assets/contact/button-portfolio.svg" height="34" alt="Portfolio" style="vertical-align: middle;"></a>
+&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/agustin-sandoval7/"><img src="assets/contact/button-linkedin.svg" height="34" alt="LinkedIn" style="vertical-align: middle;"></a>
+&nbsp;&nbsp;
+<a href="mailto:agustin.matias.sandoval@gmail.com"><img src="assets/contact/button-email.svg" height="34" alt="Email — agustin.matias.sandoval@gmail.com" style="vertical-align: middle;"></a>
 
-[agustin.matias.sandoval@gmail.com](mailto:agustin.matias.sandoval@gmail.com)
-
-Mendoza, Argentina (GMT-3) · Open to full-time roles, remote, hybrid or on-site ·
-Résumé in English and Spanish on the portfolio.
+Mendoza, Argentina (GMT-3) · Open to full-time roles — remote, hybrid or on-site ·
+Resume available in English and Spanish on the portfolio.
 
 </div>
