@@ -1,87 +1,110 @@
-# Agustín Sandoval
-
-**Full-stack developer — Mendoza, Argentina**
-
-> Que parezca simple. Que funcione en serio.
-
-Full-stack developer based in Mendoza, Argentina. I build complete systems —
-interface, API, database and deployment — and I start from the problem, not
-from the framework.
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg">
-  <img src="assets/typing-light.svg" width="720" style="max-width: 100%; height: auto;" alt="Full-stack con criterio de negocio. TypeScript, React, Next.js, API REST y PostgreSQL. Interfaz, modelo de datos, backend y deploy.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="880" style="max-width: 100%; height: auto;" alt="Make it look simple. Make it actually work. TypeScript, React, Next.js, Node.js, Spring Boot and PostgreSQL. Mendoza, Argentina, GMT-3.">
 </picture>
 
-`Mendoza, Argentina · GMT-3 · Español nativo · Inglés B2 · Disponible full-time`
+# Agustín Sandoval
 
-## Sobre mí
+**Full-stack developer** — Mendoza, Argentina · [Portfolio](https://agustinsandoval.is-a.dev/en) · [LinkedIn](https://www.linkedin.com/in/agustin-sandoval7/) · [Email](mailto:agustin.matias.sandoval@gmail.com)
 
-Trabajo como full-stack con criterio de negocio. Antes de elegir una
-tecnología, intento entender el problema, los roles, las reglas y el contexto
-donde va a funcionar lo que construyo. Después sale el modelo de datos, y
-recién después la interfaz.
+I build complete web systems — interface, API, database, deployment —
+starting with the problem, the roles and the business rules behind it.
+Currently building Groasis, a booking platform for beauty businesses. Open to
+full-time roles, remote, hybrid or on-site.
 
-Construyo sistemas completos y cuido que cada parte se pueda explicar, usar y
-verificar. Si una solución necesita una explicación larga para justificarse,
-prefiero simplificarla. También trabajo con agentes de IA con instrucciones
-propias y documentación versionada, y reviso cada entrega antes de darla por
-buena.
+`2 live demos · 1 real-client product · 1 system in production · UTN graduate`
 
-## Proyectos destacados
+## Featured work
 
-Cada proyecto tiene demo, repo o video como prueba. Los casos completos, con
-decisiones y límites, están en mi [portfolio](https://agustinsandoval.is-a.dev/).
+### Groasis — in development
 
-| Proyecto | Qué es | Estado | Prueba pública |
-|---|---|---|---|
-| [Groasis](https://github.com/AgusMS7/groasis-gestion-negocio) | Sistema para negocios de estética: agenda y gestión primero, marketplace como apoyo | ![En desarrollo](https://img.shields.io/badge/En_desarrollo-B7791F?style=flat-square) | [Repo](https://github.com/AgusMS7/groasis-gestion-negocio) |
-| [Vestoria](https://github.com/AgusMS7/vestoria-biblioteca-digital) | Biblioteca digital de fotos y videos, pedida por una clienta real; la demo usa datos ficticios | ![Demo en vivo](https://img.shields.io/badge/Demo_en_vivo-1F883D?style=flat-square) | [Demo](https://vestoria-demo.vercel.app) · [Repo](https://github.com/AgusMS7/vestoria-biblioteca-digital) |
-| [Symphoniac](https://github.com/AgusMS7/symphoniac) | Catálogo de instrumentos con búsqueda, filtros y panel de administración | ![Demo en vivo](https://img.shields.io/badge/Demo_en_vivo-1F883D?style=flat-square) | [Demo](https://symphoniac-demo.vercel.app) · [Repo](https://github.com/AgusMS7/symphoniac) |
-| [Sabroso](https://github.com/AgusMS7/sabroso) | Gestión integral para restaurantes con múltiples sucursales. Trabajo final de la Tecnicatura, en equipo de tres | ![Cerrado sin deploy](https://img.shields.io/badge/Cerrado_sin_deploy-656D76?style=flat-square) | [Repo](https://github.com/AgusMS7/sabroso) · [Video](https://www.youtube.com/watch?v=dNgjCC4dHQc) |
-| RST · Hospital Militar | Turnero web de un hospital. Pasantía frontend en RST | ![En producción](https://img.shields.io/badge/En_producci%C3%B3n-1F883D?style=flat-square) | [Turnero](https://hospital-militar.fullsalud.com.ar/) |
+<img src="assets/groasis.webp" width="720" style="max-width: 100%; height: auto;" alt="Groasis public interface for beauty businesses, running on mock data">
 
-Groasis está en construcción y todavía no tiene demo pública. Vestoria se
-presenta solo con su demo de datos ficticios: no publico el nombre de la
-clienta, sus datos ni capturas de su panel.
+Booking and management platform for beauty businesses where availability comes
+from one operational state: working hours, services, durations, breaks and
+each shop's rules. Multi-tenant PostgreSQL with row-level security on
+13 tables; search and filters run on the server. The public UI still uses
+mock data — there is no live demo yet.
+
+`Next.js 16 · TypeScript · Prisma · PostgreSQL · Auth.js`
+
+[Repository](https://github.com/AgusMS7/groasis-gestion-negocio) · [Case study](https://agustinsandoval.is-a.dev/en/projects/groasis)
+
+### Vestoria — live demo
+
+<img src="assets/vestoria.webp" width="720" style="max-width: 100%; height: auto;" alt="Vestoria photo library home screen with fictional demo data">
+
+Photo and video library built for a real client on top of the Google Drive
+folders she already used: no database, no login, readable on desktop, phone
+and TV. The public demo runs on fictional data; the client deployment stays
+private.
+
+`Next.js · React · TypeScript · Google Drive API`
+
+[Live demo](https://vestoria-demo.vercel.app) · [Repository](https://github.com/AgusMS7/vestoria-biblioteca-digital) · [Case study](https://agustinsandoval.is-a.dev/en/projects/vestoria)
+
+### Symphoniac — live demo
+
+<img src="assets/symphoniac.webp" width="720" style="max-width: 100%; height: auto;" alt="Symphoniac instrument catalog with search and filters">
+
+Instrument catalog rebuilt from a coursework project into a deployed
+full-stack demo: Spring Boot REST API with 24 endpoints, PostgreSQL, Docker
+Compose and an admin panel. The public demo is read-only by design.
+
+`React · TypeScript · Spring Boot · PostgreSQL · Docker`
+
+[Live demo](https://symphoniac-demo.vercel.app) · [Repository](https://github.com/AgusMS7/symphoniac) · [Case study](https://agustinsandoval.is-a.dev/en/projects/symphoniac)
+
+### Sabroso — closed, no deployment
+
+<img src="assets/sabroso.webp" width="720" style="max-width: 100%; height: auto;" alt="Sabroso restaurant catalog with products and ingredients">
+
+Multi-branch restaurant management on a single data model: 25 tables, five
+operational roles, and orders handled as a state machine across kitchen, cash
+register, delivery and stock. Built by a team of three as the final project
+of my degree; walkthrough on video.
+
+`NestJS · React · PostgreSQL · Auth0 · MercadoPago`
+
+[Repository](https://github.com/AgusMS7/sabroso) · [Video walkthrough](https://www.youtube.com/watch?v=dNgjCC4dHQc) · [Case study](https://agustinsandoval.is-a.dev/en/projects/sabroso)
+
+## Experience and education
+
+- **RST — Red de Salud Tecnológica** (frontend internship, Oct 2025 – Mar 2026).
+  Worked on the [Hospital Militar appointment system](https://hospital-militar.fullsalud.com.ar/)
+  in production and took charge of a landing page build with two other people
+  during the final month.
+- **UTN — Universidad Tecnológica Nacional, Mendoza.** Degree in Programming
+  (2025). First year of Systems Engineering completed in 2021; paused, with
+  plans to resume.
 
 ## Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=typescript,javascript,java,react,nextjs,tailwindcss,redux,nodejs,nestjs,spring,postgres,prisma,docker,githubactions&amp;perline=7" style="max-width: 100%; height: auto;" alt="TypeScript, JavaScript, Java, React, Next.js, Tailwind CSS, Redux, Node.js, NestJS, Spring, PostgreSQL, Prisma, Docker y GitHub Actions">
-</p>
-
-- **Lenguajes:** TypeScript · JavaScript · Java · SQL · C/C++
+- **Languages:** TypeScript · JavaScript · Java · SQL · C/C++
 - **Frontend:** React · Next.js · Tailwind CSS · Redux Toolkit
-- **Backend:** Node.js · Spring Boot · NestJS · API REST
-- **Datos:** PostgreSQL · Prisma · TypeORM · JPA
-- **Infraestructura y calidad:** Docker · GitHub Actions · Vercel · Render · Neon
+- **Backend:** Node.js · Spring Boot · NestJS · REST APIs
+- **Data:** PostgreSQL · Prisma · TypeORM · JPA
+- **Infrastructure and quality:** Docker · GitHub Actions · Vercel · Render · Neon
 
 <details>
-<summary><b>Otras herramientas, formación y trayectoria</b></summary>
+<summary><b>Background</b></summary>
 
-- **Datos y análisis:** Excel avanzado — VBA, macros, tablas dinámicas y Power
-  Query. Escribí y mantengo un sistema administrativo en Excel para una
-  organización sin fines de lucro.
-- **Otras bases de datos:** MySQL y MongoDB, de la formación académica. En
-  mis proyectos el trabajo con datos es relacional, con PostgreSQL.
-- **Diseño (uso puntual):** Photoshop · Illustrator · After Effects · Cinema 4D
-- **Arduino y robótica:** a los 15 años armé un auto a control remoto por
-  Bluetooth con app propia.
-- **Formación:** Tecnicatura Universitaria en Programación, UTN Mendoza
-  (egresado a fines de 2025). Primer año de Ingeniería en Sistemas aprobado
-  en 2021; la carrera está en pausa, con intención de retomarla.
-- **Trayectoria:** servicio técnico de celulares y computadoras desde los 13
-  años; redes e ISP en RED (2019); pasantía frontend en RST entre octubre de
-  2025 y marzo de 2026, con coordinación de dos personas en una landing
-  durante el último mes.
+- Repairing phones and computers since age 13; network installation and user
+  support at a regional ISP (2019).
+- Advanced Excel — VBA, pivot tables, Power Query: I built and still maintain
+  an administrative system for a nonprofit organization.
+- Occasional design work with Photoshop, Illustrator, After Effects and
+  Cinema 4D.
+- Arduino: at 15 I built a Bluetooth remote-controlled car with my own app.
+- Spanish native · English B2.
 
 </details>
 
-## Contacto
+## Contact
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-agustinsandoval.is--a.dev-0E7490?style=flat-square)](https://agustinsandoval.is-a.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Agustin_Sandoval-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/agustin-sandoval7/)
-[![Email](https://img.shields.io/badge/Email-agustin.matias.sandoval@gmail.com-111318?style=flat-square&logo=gmail&logoColor=white)](mailto:agustin.matias.sandoval@gmail.com)
+The work behind these projects — decisions, limits and proof links — is
+documented in my [portfolio](https://agustinsandoval.is-a.dev/en). My résumé
+in English and Spanish can be downloaded there.
 
-Portfolio con casos en español e inglés y CV descargable en ambos idiomas.
+[LinkedIn](https://www.linkedin.com/in/agustin-sandoval7/) ·
+[Email](mailto:agustin.matias.sandoval@gmail.com)
