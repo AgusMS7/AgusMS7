@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 36" width="880" height="36" role="img" aria-hidden="true">
-  <path d="M-240 18 q30 -16 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" fill="none" stroke="#7EE7FF" stroke-width="2">
-    <animateTransform attributeName="transform" type="translate" from="0 0" to="-240 0" dur="7s" repeatCount="indefinite"/>
-  </path>
-  <path d="M-240 24 q30 12 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" fill="none" stroke="#3A4150" stroke-width="2" opacity="0.7">
-    <animateTransform attributeName="transform" type="translate" from="-240 0" to="0 0" dur="11s" repeatCount="indefinite"/>
-  </path>
-</svg>

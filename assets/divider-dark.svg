@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 10" width="880" height="10" role="img" aria-hidden="true">
+  <rect x="0" y="4" width="880" height="2" fill="#252830"/>
+  <rect x="0" y="3" width="180" height="4" fill="#7EE7FF">
+    <animate attributeName="x" from="-180" to="880" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+</svg>

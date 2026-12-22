@@ -15,8 +15,8 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg">
-  <img src="assets/wave-light.svg" width="880" style="max-width: 100%; height: auto;" alt="">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" width="880" style="max-width: 100%; height: auto;" alt="">
 </picture>
 </p>
 
@@ -26,20 +26,30 @@
 
 ## About me
 
-Full-stack developer who starts with the problem — the roles, the rules and
-the data — before picking a technology. I build complete web systems:
-interface, API, database and deployment.
+Full-stack developer with business acumen. I start by understanding the
+context, the people and their rules; only then do I decide how to build —
+interface, API, database and deployment as one piece, with clear solutions
+and no unnecessary complexity.
 
-- Currently building **Groasis**, a booking platform for beauty businesses.
-- Frontend internship at **RST**: the [Hospital Militar appointment
-  system](https://hospital-militar.fullsalud.com.ar/) runs in production.
-- **Degree in Programming**, UTN Mendoza (2025). First year of Systems
-  Engineering completed in 2021; paused, with plans to resume.
-- Independent tech support since 2015 (age 13): diagnostics, repairs and
-  after-sales. Network installation and user support at a WiFi ISP in 2019.
-- Excel/VBA automation for administrative systems; I built and still
+With Vestoria I took a real client from the first conversation to delivery
+and after-sales: discovery, scope, quote, build and handover. That end to end
+ownership is how I like to work.
+
+- Currently building **Groasis**, a booking platform for beauty businesses,
+  shaped with local salon owners around their real agenda pain.
+- **RST frontend internship** (Oct 2025 – Mar 2026), in a 7-person team:
+  the [Hospital Militar appointment
+  system](https://hospital-militar.fullsalud.com.ar/) runs in production,
+  and I led the FullSalud landing build with two other people.
+- **Technical Degree in Programming**, UTN Mendoza (2025). First year of
+  Systems Engineering completed in 2021; paused, with plans to resume.
+- Repairing phones and computers since age 13, and networks and user
+  support at a WiFi ISP in 2019: systems thinking from the cable up.
+- **Excel/VBA automation** for administrative systems — built and still
   maintain one for a nonprofit organization.
-- Spanish native · English B2 · GMT-3.
+- At 15 I built a Bluetooth remote-controlled car with my own app, and won
+  the inter-school Emprende U competition with a team of five.
+- Spanish native · English B2 (Play & Say Institute) · Mendoza, GMT-3.
 
 </td>
 <td width="50%" valign="top">
@@ -113,8 +123,8 @@ limits and evidence — live in my [portfolio](https://agustinsandoval.is-a.dev/
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg">
-  <img src="assets/wave-light.svg" width="880" style="max-width: 100%; height: auto;" alt="">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" width="880" style="max-width: 100%; height: auto;" alt="">
 </picture>
 </p>
 
