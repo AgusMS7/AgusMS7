@@ -35,17 +35,21 @@ decisiones y límites, están en mi [portfolio](https://agustinsandoval.is-a.dev
 
 | Proyecto | Qué es | Estado | Prueba pública |
 |---|---|---|---|
-| [Groasis](https://github.com/AgusMS7/groasis-gestion-negocio) | Sistema para negocios de estética: agenda y gestión primero, marketplace como apoyo | En desarrollo | [Repo](https://github.com/AgusMS7/groasis-gestion-negocio) |
-| [Vestoria](https://github.com/AgusMS7/vestoria-biblioteca-digital) | Biblioteca digital de fotos y videos, pedida por una clienta real; la demo usa datos ficticios | Demo en vivo | [Demo](https://vestoria-demo.vercel.app) · [Repo](https://github.com/AgusMS7/vestoria-biblioteca-digital) |
-| [Symphoniac](https://github.com/AgusMS7/symphoniac) | Catálogo de instrumentos con búsqueda, filtros y panel de administración | Demo en vivo | [Demo](https://symphoniac-demo.vercel.app) · [Repo](https://github.com/AgusMS7/symphoniac) |
-| [Sabroso](https://github.com/AgusMS7/sabroso) | Gestión integral para restaurantes con múltiples sucursales. Trabajo final de la Tecnicatura, en equipo de tres | Cerrado, sin deploy | [Repo](https://github.com/AgusMS7/sabroso) · [Video](https://www.youtube.com/watch?v=dNgjCC4dHQc) |
-| RST · Hospital Militar | Turnero web de un hospital. Pasantía frontend en RST | En producción | [Turnero](https://hospital-militar.fullsalud.com.ar/) |
+| [Groasis](https://github.com/AgusMS7/groasis-gestion-negocio) | Sistema para negocios de estética: agenda y gestión primero, marketplace como apoyo | ![En desarrollo](https://img.shields.io/badge/En_desarrollo-B7791F?style=flat-square) | [Repo](https://github.com/AgusMS7/groasis-gestion-negocio) |
+| [Vestoria](https://github.com/AgusMS7/vestoria-biblioteca-digital) | Biblioteca digital de fotos y videos, pedida por una clienta real; la demo usa datos ficticios | ![Demo en vivo](https://img.shields.io/badge/Demo_en_vivo-1F883D?style=flat-square) | [Demo](https://vestoria-demo.vercel.app) · [Repo](https://github.com/AgusMS7/vestoria-biblioteca-digital) |
+| [Symphoniac](https://github.com/AgusMS7/symphoniac) | Catálogo de instrumentos con búsqueda, filtros y panel de administración | ![Demo en vivo](https://img.shields.io/badge/Demo_en_vivo-1F883D?style=flat-square) | [Demo](https://symphoniac-demo.vercel.app) · [Repo](https://github.com/AgusMS7/symphoniac) |
+| [Sabroso](https://github.com/AgusMS7/sabroso) | Gestión integral para restaurantes con múltiples sucursales. Trabajo final de la Tecnicatura, en equipo de tres | ![Cerrado sin deploy](https://img.shields.io/badge/Cerrado_sin_deploy-656D76?style=flat-square) | [Repo](https://github.com/AgusMS7/sabroso) · [Video](https://www.youtube.com/watch?v=dNgjCC4dHQc) |
+| RST · Hospital Militar | Turnero web de un hospital. Pasantía frontend en RST | ![En producción](https://img.shields.io/badge/En_producci%C3%B3n-1F883D?style=flat-square) | [Turnero](https://hospital-militar.fullsalud.com.ar/) |
 
 Groasis está en construcción y todavía no tiene demo pública. Vestoria se
 presenta solo con su demo de datos ficticios: no publico el nombre de la
 clienta, sus datos ni capturas de su panel.
 
 ## Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=typescript,javascript,java,react,nextjs,tailwindcss,redux,nodejs,nestjs,spring,postgres,prisma,docker,githubactions&amp;perline=7" style="max-width: 100%; height: auto;" alt="TypeScript, JavaScript, Java, React, Next.js, Tailwind CSS, Redux, Node.js, NestJS, Spring, PostgreSQL, Prisma, Docker y GitHub Actions">
+</p>
 
 - **Lenguajes:** TypeScript · JavaScript · Java · SQL · C/C++
 - **Frontend:** React · Next.js · Tailwind CSS · Redux Toolkit
@@ -76,7 +80,7 @@ clienta, sus datos ni capturas de su panel.
 
 ## Contacto
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-agustinsandoval.is--a.dev-111318?style=flat-square)](https://agustinsandoval.is-a.dev/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-agustinsandoval.is--a.dev-0E7490?style=flat-square)](https://agustinsandoval.is-a.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Agustin_Sandoval-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/agustin-sandoval7/)
 [![Email](https://img.shields.io/badge/Email-agustin.matias.sandoval@gmail.com-111318?style=flat-square&logo=gmail&logoColor=white)](mailto:agustin.matias.sandoval@gmail.com)
 
