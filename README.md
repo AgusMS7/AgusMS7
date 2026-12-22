@@ -5,70 +5,67 @@
 
 # Agustín Sandoval
 
-**Full-stack developer** — Mendoza, Argentina · [Portfolio](https://agustinsandoval.is-a.dev/en) · [LinkedIn](https://www.linkedin.com/in/agustin-sandoval7/) · [Email](mailto:agustin.matias.sandoval@gmail.com)
+**Full-stack developer** — Mendoza, Argentina
 
 I build complete web systems — interface, API, database, deployment —
 starting with the problem, the roles and the business rules behind it.
-Currently building Groasis, a booking platform for beauty businesses. Open to
-full-time roles, remote, hybrid or on-site.
+Currently building Groasis, a booking platform for beauty businesses.
 
 `2 live demos · 1 real-client product · 1 system in production · UTN graduate`
 
-## Featured work
+## Tech stack
 
-### Groasis — in development
+The stack behind the projects below, grouped by layer.
 
-<img src="assets/groasis.webp" width="720" style="max-width: 100%; height: auto;" alt="Groasis public interface for beauty businesses, running on mock data">
+### Languages
 
-Booking and management platform for beauty businesses where availability comes
-from one operational state: working hours, services, durations, breaks and
-each shop's rules. Multi-tenant PostgreSQL with row-level security on
-13 tables; search and filters run on the server. The public UI still uses
-mock data — there is no live demo yet.
+<img src="assets/stack/languages.svg" height="56" alt="TypeScript, JavaScript, Java and C++ logos">
 
-`Next.js 16 · TypeScript · Prisma · PostgreSQL · Auth.js`
+`TypeScript · JavaScript · Java · SQL · C/C++`
 
-[Repository](https://github.com/AgusMS7/groasis-gestion-negocio) · [Case study](https://agustinsandoval.is-a.dev/en/projects/groasis)
+### Frontend
 
-### Vestoria — live demo
+<img src="assets/stack/frontend.svg" height="56" alt="React, Next.js, Tailwind CSS and Redux logos">
 
-<img src="assets/vestoria.webp" width="720" style="max-width: 100%; height: auto;" alt="Vestoria photo library home screen with fictional demo data">
+`React · Next.js · Tailwind CSS · Redux Toolkit`
 
-Photo and video library built for a real client on top of the Google Drive
-folders she already used: no database, no login, readable on desktop, phone
-and TV. The public demo runs on fictional data; the client deployment stays
-private.
+### Backend
 
-`Next.js · React · TypeScript · Google Drive API`
+<img src="assets/stack/backend.svg" height="56" alt="Node.js, NestJS and Spring logos">
 
-[Live demo](https://vestoria-demo.vercel.app) · [Repository](https://github.com/AgusMS7/vestoria-biblioteca-digital) · [Case study](https://agustinsandoval.is-a.dev/en/projects/vestoria)
+`Node.js · NestJS · Spring Boot · REST APIs`
 
-### Symphoniac — live demo
+### Data
 
-<img src="assets/symphoniac.webp" width="720" style="max-width: 100%; height: auto;" alt="Symphoniac instrument catalog with search and filters">
+<img src="assets/stack/data.svg" height="56" alt="PostgreSQL, Prisma, MySQL and MongoDB logos">
 
-Instrument catalog rebuilt from a coursework project into a deployed
-full-stack demo: Spring Boot REST API with 24 endpoints, PostgreSQL, Docker
-Compose and an admin panel. The public demo is read-only by design.
+`PostgreSQL · Prisma · TypeORM · JPA · MySQL · MongoDB`
 
-`React · TypeScript · Spring Boot · PostgreSQL · Docker`
+PostgreSQL is my main database — relational modeling is the core of my work.
+MySQL and MongoDB come from academic training.
 
-[Live demo](https://symphoniac-demo.vercel.app) · [Repository](https://github.com/AgusMS7/symphoniac) · [Case study](https://agustinsandoval.is-a.dev/en/projects/symphoniac)
+### Infrastructure and quality
 
-### Sabroso — closed, no deployment
+<img src="assets/stack/infra.svg" height="56" alt="Docker, GitHub Actions, Git and Vercel logos">
 
-<img src="assets/sabroso.webp" width="720" style="max-width: 100%; height: auto;" alt="Sabroso restaurant catalog with products and ingredients">
+`Docker · GitHub Actions · Git · Vercel · Render · Neon`
 
-Multi-branch restaurant management on a single data model: 25 tables, five
-operational roles, and orders handled as a state machine across kitchen, cash
-register, delivery and stock. Built by a team of three as the final project
-of my degree; walkthrough on video.
+## Projects
 
-`NestJS · React · PostgreSQL · Auth0 · MercadoPago`
+Four projects, each with a public proof link. Full case studies — decisions,
+limits and evidence — live in my [portfolio](https://agustinsandoval.is-a.dev/en).
 
-[Repository](https://github.com/AgusMS7/sabroso) · [Video walkthrough](https://www.youtube.com/watch?v=dNgjCC4dHQc) · [Case study](https://agustinsandoval.is-a.dev/en/projects/sabroso)
+| Project | What it does | Proof |
+|---|---|---|
+| **Groasis** — in development | Booking platform for beauty businesses; multi-tenant PostgreSQL with row-level security on 13 tables. Public UI on mock data, no live demo yet. | [Repository](https://github.com/AgusMS7/groasis-gestion-negocio) · [Case study](https://agustinsandoval.is-a.dev/en/projects/groasis) |
+| **Vestoria** — live demo | Photo library built for a real client on her Google Drive folders: no database, no login. Public demo with fictional data. | [Demo](https://vestoria-demo.vercel.app) · [Repository](https://github.com/AgusMS7/vestoria-biblioteca-digital) · [Case study](https://agustinsandoval.is-a.dev/en/projects/vestoria) |
+| **Symphoniac** — live demo | Instrument catalog rebuilt into a deployed full-stack demo: Spring Boot REST API with 24 endpoints, PostgreSQL, Docker and an admin panel. Read-only demo. | [Demo](https://symphoniac-demo.vercel.app) · [Repository](https://github.com/AgusMS7/symphoniac) · [Case study](https://agustinsandoval.is-a.dev/en/projects/symphoniac) |
+| **Sabroso** — closed, no deployment | Multi-branch restaurant management on one data model: 25 tables, five operational roles, orders as a state machine. Team capstone of three. | [Repository](https://github.com/AgusMS7/sabroso) · [Video](https://www.youtube.com/watch?v=dNgjCC4dHQc) · [Case study](https://agustinsandoval.is-a.dev/en/projects/sabroso) |
 
 ## Experience and education
+
+Compact on purpose — this profile points at proof, and the full record lives
+in my portfolio and résumé.
 
 - **RST — Red de Salud Tecnológica** (frontend internship, Oct 2025 – Mar 2026).
   Worked on the [Hospital Militar appointment system](https://hospital-militar.fullsalud.com.ar/)
@@ -78,16 +75,8 @@ of my degree; walkthrough on video.
   (2025). First year of Systems Engineering completed in 2021; paused, with
   plans to resume.
 
-## Stack
-
-- **Languages:** TypeScript · JavaScript · Java · SQL · C/C++
-- **Frontend:** React · Next.js · Tailwind CSS · Redux Toolkit
-- **Backend:** Node.js · Spring Boot · NestJS · REST APIs
-- **Data:** PostgreSQL · Prisma · TypeORM · JPA
-- **Infrastructure and quality:** Docker · GitHub Actions · Vercel · Render · Neon
-
 <details>
-<summary><b>Background</b></summary>
+<summary><b>Earlier background</b></summary>
 
 - Repairing phones and computers since age 13; network installation and user
   support at a regional ISP (2019).
@@ -96,15 +85,14 @@ of my degree; walkthrough on video.
 - Occasional design work with Photoshop, Illustrator, After Effects and
   Cinema 4D.
 - Arduino: at 15 I built a Bluetooth remote-controlled car with my own app.
-- Spanish native · English B2.
 
 </details>
 
 ## Contact
 
-The work behind these projects — decisions, limits and proof links — is
-documented in my [portfolio](https://agustinsandoval.is-a.dev/en). My résumé
-in English and Spanish can be downloaded there.
-
-[LinkedIn](https://www.linkedin.com/in/agustin-sandoval7/) ·
-[Email](mailto:agustin.matias.sandoval@gmail.com)
+- **Portfolio:** [agustinsandoval.is-a.dev](https://agustinsandoval.is-a.dev/en) —
+  case studies in English and Spanish, résumé downloadable there.
+- **LinkedIn:** [agustin-sandoval7](https://www.linkedin.com/in/agustin-sandoval7/)
+- **Email:** [agustin.matias.sandoval@gmail.com](mailto:agustin.matias.sandoval@gmail.com)
+- **Location:** Mendoza, Argentina (GMT-3) · Spanish native · English B2 ·
+  open to full-time roles, remote, hybrid or on-site.
